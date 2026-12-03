@@ -6,7 +6,7 @@
 <td align="left">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/andrej-gruevski-876501269/)
-[![View CV](https://img.shields.io/badge/View%20CV-red?logo=adobeacrobatreader&logoColor=white)](https://andrejgruevski.github.io/andrejgruevski/AndrejGruevski-Resume.pdf)
+[![View CV](https://img.shields.io/badge/View%20CV-red?logo=adobeacrobatreader&logoColor=white)](https://andrejgruevski.github.io/andrejgruevski/AndrejGruevski-CV.pdf)
 </td>
 <td align="right">
 
